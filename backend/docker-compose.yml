@@ -1,0 +1,38 @@
+services:
+  my-service:
+    build:
+      context: ./my-service
+      dockerfile: Dockerfile
+      args:
+        NODE_ENV: production
+    container_name: my-service
+    ports:
+      - "8000:8000"
+    networks:
+      - my-network
+    volumes:
+      - my-volume:/app/data
+    environment:
+      API_KEY: abc123
+
+  my-other-service:
+    build:
+      context: ./my-other-service
+      dockerfile: Dockerfile
+      args:
+        NODE_ENV: production
+    container_name: my-other-service
+    ports:
+      - "4000:4000"
+    networks:
+      - my-network
+    volumes:
+      - my-volume:/app/data
+    environment:
+      API_KEY: abc123
+
+networks:
+  my-network:
+
+volumes:
+  my-volume:

@@ -1,0 +1,46 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  color: #111;
+}
+
+.app {
+  max-width: 640px;
+  margin: 48px auto;
+  padding: 24px;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+h1,
+p {
+  margin-top: 0;
+}
+
+button {
+  padding: 10px 16px;
+  border: 1px solid #111;
+  background: #111;
+  color: #fff;
+  cursor: pointer;
+}
+
+#status {
+  min-height: 24px;
+  margin: 16px 0;
+}
+
+#users-list {
+  margin: 0;
+  padding-left: 20px;
+}
+
+#users-list li + li {
+  margin-top: 8px;
+}
